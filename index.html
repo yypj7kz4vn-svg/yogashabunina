@@ -108,7 +108,12 @@ video.lesson-vid{width:100%;background:#000;aspect-ratio:16/9}
 .step-n{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:600;color:var(--sage);min-width:36px}
 .step h4{font-size:16px;margin-bottom:4px}
 .step p{font-size:14px;color:var(--ink-soft)}
-@media(max-width:900px){.lesson-grid{grid-template-columns:1fr;gap:32px}}
+.need{margin-top:56px;padding:36px 40px;border:1px solid rgba(30,30,30,.1);border-left:3px solid var(--sage)}
+.need-title{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;margin-bottom:14px}
+.need-list{list-style:none;display:grid;gap:8px}
+.need-list li{font-size:15px;color:var(--ink-soft);padding-left:22px;position:relative}
+.need-list li::before{content:'—';position:absolute;left:0;color:var(--sage)}
+@media(max-width:900px){.lesson-grid{grid-template-columns:1fr;gap:32px}.need{margin-top:32px;padding:26px 24px}}
 
 /* THERAPY */
 .therapy{background:var(--sage-light)}
@@ -283,6 +288,15 @@ footer a:hover{color:var(--cream)}
         <div class="step"><div class="step-n">2</div><div><h4>Выберем время</h4><p>Будни после 19:00 или выходные днём.</p></div></div>
         <div class="step"><div class="step-n">3</div><div><h4>Первое занятие — диагностика, 75 минут</h4><p>15 минут — запрос и цели, 60 минут — первая практика. Дальше — честное решение.</p></div></div>
       </div>
+    </div>
+    <div class="need">
+      <h3 class="need-title">Что понадобится</h3>
+      <ul class="need-list">
+        <li>Коврик и пара метров свободного места.</li>
+        <li>Удобная одежда, которая не сковывает движения.</li>
+        <li>Ноутбук или планшет с камерой. Телефон не подойдёт: камера должна стоять так, чтобы я видела вас целиком, — иначе не смогу корректировать технику.</li>
+        <li>Стабильный интернет и Telegram или MAX.</li>
+      </ul>
     </div>
   </div>
 </section>
